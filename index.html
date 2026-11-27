@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>С наступающим</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;1,500;1,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="aurora"></div>
+<canvas id="snow"></canvas>
+<main class="screen active" id="s1"><div class="wrap">
+  <div class="tree" id="tree">
+    <img src="tree.png" alt="">
+    <div class="lights" id="lights"></div>
+  </div>
+  <h1>Ёлка пока тёмная</h1>
+  <p>Нажми на неё или на кнопку, и гирлянда загорится.</p>
+  <button id="go">Зажечь гирлянду</button>
+</div></main>
+<main class="screen" id="s2"><div class="wrap">
+  <h2>Ира, с наступающим!</h2>
+  <p class="type" id="intro"></p>
+  <div class="window later" id="win">
+    <div id="details">
+      <div class="big">С Новым годом!</div>
+      <p>Пусть в новом году будет больше снега, тепла и поводов улыбнуться.</p>
+    </div>
+    <canvas id="frost"></canvas>
+  </div>
+  <div class="later" id="after">
+    <div id="count"></div>
+    <button id="yes">Спасибо</button>
+    <p id="reply" style="margin-top:20px"></p>
+  </div>
+</div></main>
+<script src="script.js"></script>
+</body>
+</html>
